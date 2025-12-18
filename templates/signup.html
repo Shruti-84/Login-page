@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-bg">
+
+  <!-- circular overlay for reveal animation -->
+  <div id="reveal-overlay" class="reveal-overlay"></div>
+
+  <main class="center-wrap">
+    <section class="signup-card animate-fade-in">
+      <header class="card-header">
+        <h1>Create an account</h1>
+        <p class="muted">Join us — it's quick and easy.</p>
+      </header>
+
+      <form id="signup-form" class="form-grid" action="#" method="post" novalidate>
+        <div class="row">
+          <input type="text" name="name" placeholder="Full name" class="input-box" required>
+        </div>
+
+        <div class="row">
+          <input type="email" name="email" placeholder="Email address" class="input-box" required>
+        </div>
+
+        <div class="row two-col">
+          <input type="password" name="password" placeholder="Password" class="input-box" required>
+          <input type="password" name="confirm" placeholder="Confirm password" class="input-box" required>
+        </div>
+
+        <button type="submit" class="signup-btn">Create account</button>
+
+        <div class="or-sep" aria-hidden="true"><span>OR</span></div>
+
+        <div class="login-btns">
+          <a class="socialbtn google" href="#">
+            <img class="google-icon" src="//static.naukimg.com/s/5/105/i/ic-google.png" alt="google">
+            <span>Sign up with Google</span>
+          </a>
+        </div>
+
+        <p class="text-center muted mt-12">
+          Already have an account?
+          <a href="login.html" class="underline font-semibold">Sign in</a>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
